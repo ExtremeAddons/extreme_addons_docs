@@ -2,5 +2,9 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../Bmesh Clean/bmesh_clean_docs" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../Cyber Holograms/cyber_holograms_docs" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../Hdri Maker/hdri_maker_docs" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../Progetto Materiali/extreme_pbr_docs" vcs="Git" />
   </component>
 </project>
