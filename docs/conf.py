@@ -6,13 +6,14 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'Extreme-Addons Documentation'
-copyright = '2023, Andrea Donati'
-author = 'Andrea Donati'
-release = '1.0'
-
 import os
 import sys
+from datetime import date
+
+project = 'Extreme-Addons Documentation'
+copyright = f'{date.today().year}, Extreme Addons - VAT: IT03746390123'
+author = 'Andrew_D'
+release = '1.0'
 
 sys.path.insert(0, os.path.abspath('../../..'))
 
@@ -23,7 +24,7 @@ sys.path.append(os.path.relpath(os.path.dirname(__file__)))
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
 
-extensions = ['sphinx_rtd_theme']
+extensions = []
 
 templates_path = ['_templates']
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
@@ -32,17 +33,33 @@ exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
 
-html_theme = "sphinx_rtd_theme"
+html_theme = "furo"
 
 logo = os.path.join(os.path.relpath(os.path.dirname(__file__)), "_static", "_images", "logos",
                     "square_logo_wide.png")
 
 html_logo = logo
 html_theme_options = {
-    'logo_only': False,
-    'display_version': False,
-    'titles_only': True
+    "light_css_variables": {
+        "color-brand-primary": "#e07b00",
+        "color-brand-content": "#e07b00",
+    },
+    "dark_css_variables": {
+        "color-brand-primary": "#f29120",
+        "color-brand-content": "#f29120",
+        "color-background-primary": "#121212",
+        "color-background-secondary": "#1a1a1a",
+        "color-background-hover": "#262626",
+        "color-background-border": "#2d2d2d",
+        "color-foreground-primary": "#ffffff",
+        "color-foreground-secondary": "#b3b3b3",
+    },
 }
+
+# Forza la modalita scura di default
+html_js_files = [
+    ("theme_force.js", {"defer": "defer"}),
+]
 
 html_theme_path = ["_themes", ]
 html_static_path = ['_static']
