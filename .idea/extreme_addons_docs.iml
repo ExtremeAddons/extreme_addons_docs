@@ -6,9 +6,5 @@
     </content>
     <orderEntry type="jdk" jdkName="Python 3.12 (extreme_addons_docs)" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
-    <orderEntry type="module" module-name="extreme_pbr_docs" />
-    <orderEntry type="module" module-name="hdri_maker_docs" />
-    <orderEntry type="module" module-name="cyber_holograms_docs" />
-    <orderEntry type="module" module-name="bmesh_clean_docs" />
   </component>
 </module>

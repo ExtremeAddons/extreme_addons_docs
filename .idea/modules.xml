@@ -2,11 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/../../Bmesh Clean/bmesh_clean_docs/.idea/bmesh_clean_docs.iml" filepath="$PROJECT_DIR$/../../Bmesh Clean/bmesh_clean_docs/.idea/bmesh_clean_docs.iml" />
-      <module fileurl="file://$PROJECT_DIR$/../../Cyber Holograms/cyber_holograms_docs/.idea/cyber_holograms_docs.iml" filepath="$PROJECT_DIR$/../../Cyber Holograms/cyber_holograms_docs/.idea/cyber_holograms_docs.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/extreme_addons_docs.iml" filepath="$PROJECT_DIR$/.idea/extreme_addons_docs.iml" />
-      <module fileurl="file://$PROJECT_DIR$/../../Progetto Materiali/extreme_pbr_docs/.idea/extreme_pbr_docs.iml" filepath="$PROJECT_DIR$/../../Progetto Materiali/extreme_pbr_docs/.idea/extreme_pbr_docs.iml" />
-      <module fileurl="file://$PROJECT_DIR$/../../Hdri Maker/hdri_maker_docs/.idea/hdri_maker_docs.iml" filepath="$PROJECT_DIR$/../../Hdri Maker/hdri_maker_docs/.idea/hdri_maker_docs.iml" />
     </modules>
   </component>
 </project>

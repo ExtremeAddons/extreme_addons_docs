@@ -10,15 +10,18 @@ import os
 import sys
 from datetime import date
 
-project = 'Extreme-Addons Documentation'
+project = 'Extreme-Addons'
 copyright = f'{date.today().year}, Extreme Addons - VAT: IT03746390123'
 author = 'Andrew_D'
-release = '1.0'
 
 sys.path.insert(0, os.path.abspath('../../..'))
 
 # Inseriamo il percorso al file conf.py:
 sys.path.append(os.path.relpath(os.path.dirname(__file__)))
+
+from replace_youtube_iframes import replace_youtube_iframes
+
+replace_youtube_iframes()
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
